@@ -1,0 +1,1 @@
+implementation("com.google.firebase:firebase-analytics")implementation(platform("com.google.firebase:firebase-bom:33.9.0"))id("com.google.gms.google-services")id("com.android.application")id("com.google.gms.google-services") version "4.4.2" apply falsehttps://shopee.co.id/shop/1301725367www.instagram.com/asgstore90https://web.facebook.com/Asgstore90
